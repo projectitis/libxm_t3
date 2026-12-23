@@ -1,4 +1,12 @@
 # libxm_t3
+
+> [!IMPORTANT]
+> # This project has moved
+>
+> Development continues at **[craftmicro/craftmicro-libxm](https://github.com/craftmicro/craftmicro-libxm)**, a fork of the current version of libxm.
+>
+> This repository is based on a 2017 version of libxm and is no longer maintained. It plays only some XM files, and known bugs here will not be fixed.
+
 Port of libxm (by Artefact2) for Teensy 3x microprocessors
 
 ## Status
